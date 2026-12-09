@@ -17,7 +17,7 @@
 
 ## Запуск
 ```
-git clone https://github.com/lonlix/task-tracker.git
+git clone https://github.com/predrassvet/task-tracker.git
 cd task-tracker
 python main.py
 ```
